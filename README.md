@@ -17,7 +17,7 @@
 
 ### 🧑‍💻 About me
 
-I'm a Data Analyst at **Flying Colour Business Setup Services L.L.C.**, where I've been the sole analytics lead since October 2023. That means I own the whole chain: raw CRM exports, ETL, data modelling, and the dashboards people open every morning.
+I'm a Data Analyst at **Flyingcolour Business Setup Services L.L.C.**, where I've been the sole analytics lead since October 2023. That means I own the whole chain: raw CRM exports, ETL, data modelling, and the dashboards people open every morning.
 
 Most of my work comes down to one question: **where are leads coming from, what happens to them, and what's actually worth the spend?**
 
@@ -32,7 +32,8 @@ devang = {
     "daily_tools": ["SQL", "Power BI", "DAX", "Python", "Zoho Analytics"],
     "good_at":     ["KPIs that people actually use", "ETL that doesn't break at 9am",
                     "funnel & cohort analysis", "A/B tests", "forecasting"],
-    "learning":    ["Databricks", "PySpark", "ML pipelines"],
+    "also_use":    ["Databricks", "PySpark", "Delta Lake"],
+    "learning":    ["ML pipelines"],
     "fun_fact":    "music on, games after, dashboards in between 🎧🎮",
 }
 ```
@@ -41,22 +42,33 @@ devang = {
 
 ### 📊 Power BI Portfolio
 
-Each project starts from a raw public dataset. I clean it, engineer features, build a proper data model, and then design the report. No pre-cleaned Kaggle shortcuts.
+**[See all the reports →](https://github.com/devang-raval/powerbi-analytics-portfolio)**
 
-| # | Project | What it's about | Status |
-|:-:|---|---|:-:|
-| 01 | 🎯 **Olist Lead Funnel** | Follows marketing-qualified leads from first touch to closed-won seller: stage-wise conversion rates, sales-cycle length and lead-source attribution. It shows exactly where the funnel leaks, and which channels bring leads that actually close, not just ones that look good in the monthly report. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 02 | 📦 **Olist E-commerce Operations** | Order-to-doorstep operations for a Brazilian marketplace: on-time delivery rate, estimated vs. actual delivery time, freight cost as a share of order value, and how delivery delays feed into review scores. A five-star product doesn't stay five stars if it shows up two weeks late. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 03 | 🏪 **Rossmann Store Sales** | Sales performance across 1,000+ drugstores: promo uplift, seasonality, holiday effects and competitor proximity, plus a sales forecast for planning stock and staffing. Because "it'll probably be busy before Christmas" isn't a forecast. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 04 | 💎 **Online Retail RFM & CLV** | Segments customers by Recency, Frequency and Monetary value into cohorts like Champions, At-Risk and Hibernating, then estimates Customer Lifetime Value to show where retention spend actually pays back. All customers are valued; some are just valued more. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 05 | 📉 **Telco Churn & Revenue at Risk** | Churn rate, monthly revenue at risk, and what drives it: contract type, tenure, payment method and service bundles. At-risk customers are ranked by value, so the retention team calls the right people first. Keeping a customer is cheaper than winning a new one, and this shows which ones are worth the call. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 06 | 🚚 **USAID Supply Chain Shipments** | Health-commodity shipments to countries around the world: on-time delivery against scheduled dates, freight cost as a share of shipment value, shipment mode (air, ocean, truck) trade-offs, and vendor and country performance. When the cargo is medicine, "delayed" stops being just a KPI. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 07 | 🛠️ **IT Service Desk SLA** | Ticket inflow, backlog ageing, MTTR and SLA breach rates by priority, category and team. It pinpoints where breaches cluster, so the fix is a process change and not another "everyone please work faster" email. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 08 | 🌫️ **India Air Quality (Ahmedabad focus)** | AQI and pollutant trends (PM2.5, PM10, NO₂ and more) across Indian cities, zooming in on Ahmedabad: seasonal patterns, winter spikes and how the city stacks up against its peers. Analysed by someone who breathes the dataset every day. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 09 | 📣 **Marketing Campaigns & A/B Test** | Campaign performance through the full funnel (impressions, CTR, CPC, conversion rate, CPA and ROAS), plus a proper A/B test with lift, statistical significance and confidence intervals. It settles the "which ad is better?" debate with statistics instead of whoever's loudest in the meeting. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 10 | 🏆 **AdventureWorks Sales vs Target** | Actuals vs. targets by territory, sales rep and product category: target attainment, variance, YoY growth and margin mix. It shows who hit quota, who's "almost there", and exactly how far "almost" is. | ![Completed](https://img.shields.io/badge/-Completed-2EA44F?style=flat-square) |
-| 11 | ⌚ **LifeSnaps Health Band** | Health and fitness analytics on real wearable data: activity, sleep and engagement patterns across participants, and what separates the consistent users from the ones whose band lives in a drawer. My smartwatch has been judging me for years; now it's my turn. | ![In Progress](https://img.shields.io/badge/-In_Progress-FFA500?style=flat-square) |
-| 12 | 🏦 **Lending Club Credit Risk ML Pipeline** | A full ML pipeline on Lending Club loans (2007–2018), built on a big-data platform: EDA, statistical testing, feature engineering, and default-probability models compared head to head, with a Power BI layer for portfolio risk. Basically, teaching a model to say "no" politely and correctly. | ![Coming Soon](https://img.shields.io/badge/-Coming_Soon-0A66C2?style=flat-square) |
+Each project starts from a public dataset. I check it, clean it and log every rule, build a proper data model, and then design the report. More than once, the cleaning changed the answer.
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Telco%20Churn"><img src="https://github.com/devang-raval/powerbi-analytics-portfolio/raw/main/Telco%20Churn/images/dashboard/01_overview.jpg" alt="Telco Churn overview page"></a><br><sub>Telco Churn</sub></td>
+<td width="33%" align="center"><a href="https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Olist%20Ecommerce%20Operations"><img src="https://github.com/devang-raval/powerbi-analytics-portfolio/raw/main/Olist%20Ecommerce%20Operations/images/dashboard/01_overview.jpg" alt="Olist Operations overview page"></a><br><sub>Olist Operations</sub></td>
+<td width="33%" align="center"><a href="https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/India%20Air%20Quality"><img src="https://github.com/devang-raval/powerbi-analytics-portfolio/raw/main/India%20Air%20Quality/images/dashboard/01_overview.jpg" alt="India Air Quality overview page"></a><br><sub>India Air Quality</sub></td>
+</tr>
+</table>
+
+| Project | What I found |
+|---|---|
+| 🎯 **[Olist Lead Funnel](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Olist%20Lead%20Funnel)** | Follows 8,000 leads from first contact to signed seller, then checks if those sellers sold anything. **56% made no sale in their first 90 days.** Winning the deal was never the problem. |
+| 📦 **[Olist E-commerce Operations](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Olist%20Ecommerce%20Operations)** | Late deliveries and what they do to reviews. **Late orders score 2.2 stars against 4.3,** and the delay sits with the carrier, not the seller. A five-star product doesn't stay five stars if it shows up two weeks late. |
+| 🏪 **[Rossmann Store Sales](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Rossmann%20Store%20Sales)** | Promotions, competitors and a 6-week forecast for 1,115 drugstores. **A promo day adds 39% in a typical store,** but it depends a lot on the store. Because "it'll probably be busy before Christmas" isn't a forecast. |
+| 💎 **[Online Retail RFM & CLV](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Online%20Retail%20RFM%20and%20CLV)** | Customer segments and what each customer is worth over the next year. **14% of customers bring in 52% of sales.** All customers are valued; some are just valued more. |
+| 📉 **[Telco Churn & Revenue at Risk](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Telco%20Churn)** | Who leaves, why, and who to call first. **26.5% of customers left and took 30.5% of monthly revenue.** Calling the riskiest 30% reaches two thirds of the people who leave. |
+| 🚚 **[USAID Supply Chain](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/USAID%20Supply%20Chain)** | Shipments of HIV medicines and test kits: late deliveries, vendors and freight. **Merging small shipments saves more than switching from air to sea.** When the cargo is medicine, "delayed" stops being just a KPI. |
+| 🛠️ **[IT Service Desk SLA](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/IT%20Service%20Desk%20SLA)** | Why tickets miss their deadline. **Never passed on: 88% on time. Passed on five times or more: 21%.** So the fix is better routing, not another "everyone please work faster" email. |
+| 🌫️ **[India Air Quality](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/India%20Air%20Quality)** | The data ranks Ahmedabad as India's most polluted city. **It isn't: one column was mostly a copy of another, and the corrected rank is 9th of 19.** Checked by someone who breathes the dataset every day. |
+| 📣 **[Marketing Campaigns & A/B Test](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/Marketing%20Campaigns%20AB%20Test)** | An online ad tested on 588,000 people, and a bank's phone campaign. **The ad lifts conversions by 43%, but only for people who saw it more than 20 times.** The z-test and confidence interval run live in DAX. |
+| 🏆 **[AdventureWorks Sales vs Target](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/AdventureWorks%20Sales%20Targets)** | Sales against target, by rep, product and region. **Sales are up 28% and the company keeps $1.29 of every $100.** Hitting the target and making money turned out to be two different things. |
+| ⌚ **[LifeSnaps Health Band](https://github.com/devang-raval/powerbi-analytics-portfolio/tree/main/LifeSnaps%20Health%20Band)** | Fitbit data from 71 volunteers. **On 3 days in 10 the band sat in a drawer, and the app still logged calories.** My smartwatch has been judging me for years; now it's my turn. |
+
+**Coming to GitHub next:** 🏦 **Lending Club Credit Risk ML Pipeline.** Loans from 2007 to 2018 on Databricks: EDA, statistical testing, feature engineering and default-probability models compared head to head, with a Power BI layer for portfolio risk. Basically, teaching a model to say "no" politely and correctly.
 
 ---
 
